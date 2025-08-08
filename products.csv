@@ -1,0 +1,21 @@
+product_id,product_name,category,price
+1,Product_1,Accessories,956.31
+2,Product_2,Accessories,35.02
+3,Product_3,Clothing,210.76
+4,Product_4,Accessories,915.11
+5,Product_5,Clothing,220.79
+6,Product_6,Electronics,944.01
+7,Product_7,Electronics,480.61
+8,Product_8,Accessories,217.15
+9,Product_9,Electronics,900.69
+10,Product_10,Footwear,25.86
+11,Product_11,Accessories,739.28
+12,Product_12,Home Appliances,535.01
+13,Product_13,Electronics,563.63
+14,Product_14,Accessories,67.37
+15,Product_15,Accessories,573.79
+16,Product_16,Footwear,676.27
+17,Product_17,Footwear,570.54
+18,Product_18,Home Appliances,716.83
+19,Product_19,Electronics,92.33
+20,Product_20,Clothing,488.44
